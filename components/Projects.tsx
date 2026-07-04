@@ -5,6 +5,7 @@ const projects = [
       "Skip's re-engagement team was filing 90+ analyst tickets a year just to get basic customer data. I built Toqan, an AI agent on BigQuery, so they could query it themselves. Set up the adoption KPIs, tracked usage, and wired it into their daily workflow. The ticket queue dropped to near zero.",
     tags: ["BigQuery", "AI Agent", "Python", "SQL", "Claude API"],
     highlight: true,
+    github: null,
   },
   {
     title: "Reengagement Universe Analysis",
@@ -12,20 +13,23 @@ const projects = [
       "Split Skip's full customer base into 4 cohorts by churn risk and engagement depth, then built a targeted re-engagement strategy for each one. Used holdout groups and campaign lift analysis to measure what actually brought customers back.",
     tags: ["Cohort Analysis", "SQL", "Python", "BigQuery", "A/B Testing"],
     highlight: false,
+    github: null,
   },
   {
-    title: "Global Scheduling & Workforce Analytics",
+    title: "Customer Cohort Retention Analysis",
     description:
-      "Built dashboards and demand forecasting models tracking SLA, courier volumes, and scheduling efficiency across Canada, UK, Australia, and NZ. Four countries, one consistent view, cleaner decisions for workforce planning leadership.",
-    tags: ["SQL", "Tableau", "Demand Forecasting", "Operations Analytics"],
+      "End-to-end cohort retention analysis in SQL on BigQuery's thelook_ecommerce dataset. Tracks monthly cohort size, retention rates by period, and produces a heatmap-ready output. Built to demonstrate the same cohort methodology used in production at Skip.",
+    tags: ["SQL", "BigQuery", "Cohort Analysis", "Retention"],
     highlight: false,
+    github: "https://github.com/issacbesil/customer-cohort-analysis",
   },
   {
-    title: "CRM Lifecycle Measurement Framework",
+    title: "A/B Test Analysis in SQL",
     description:
-      "Built a measurement framework for Skip's CRM lifecycle programs using holdout testing and campaign lift analysis. Every experiment result tied back to real retention and reactivation numbers, reported monthly to senior leadership.",
-    tags: ["Holdout Testing", "Campaign Lift", "A/B Testing", "Tableau", "BigQuery"],
+      "Full A/B test pipeline in BigQuery: hash-based user assignment, SRM check, conversion rate analysis, and a two-proportion z-test for statistical significance. Outputs a plain-English verdict — ship, hold, or extend the test.",
+    tags: ["SQL", "BigQuery", "A/B Testing", "Statistics"],
     highlight: false,
+    github: "https://github.com/issacbesil/ab-test-analysis",
   },
 ];
 
@@ -69,7 +73,7 @@ export default function Projects() {
               >
                 {project.description}
               </p>
-              <div className="flex flex-wrap gap-2">
+              <div className="flex flex-wrap gap-2 mb-4">
                 {project.tags.map((tag) => (
                   <span
                     key={tag}
@@ -83,6 +87,16 @@ export default function Projects() {
                   </span>
                 ))}
               </div>
+              {project.github && (
+                <a
+                  href={project.github}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 text-xs font-medium text-gold hover:underline"
+                >
+                  View on GitHub →
+                </a>
+              )}
             </div>
           ))}
         </div>
