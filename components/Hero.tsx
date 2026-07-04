@@ -9,9 +9,8 @@ export default function Hero() {
           Besil Issac
         </h1>
         <p className="text-lg text-slate-400 max-w-2xl mb-12 leading-relaxed">
-          6 years building analytics at Skip (SkipTheDishes) — from customer lifecycle
-          experimentation and cohort analysis to AI-powered analytics tools that embed
-          insights directly into stakeholder workflows.
+          6 years at Skip turning customer data into decisions. I run experiments,
+          build cohort models, and ship AI analytics tools that teams actually use.
         </p>
 
         <div className="flex flex-wrap gap-3 mb-16">

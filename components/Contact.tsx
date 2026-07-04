@@ -30,8 +30,7 @@ export default function Contact() {
           <div className="flex-1 h-px bg-slate-100" />
         </div>
         <p className="text-slate-500 mb-12 max-w-lg">
-          Open to analytics and insights roles in Toronto / GTA. Reach out directly or connect
-          on LinkedIn.
+          Open to analytics roles in Toronto and the GTA. Email works best, or find me on LinkedIn.
         </p>
         <div className="grid sm:grid-cols-2 gap-4 max-w-2xl">
           {links.map((l) => (

@@ -1,8 +1,8 @@
 const stats = [
   { value: "6", label: "Years at Skip" },
-  { value: "90+", label: "Analyst tickets eliminated/yr via Toqan" },
+  { value: "90+", label: "Analyst tickets killed per year by Toqan" },
   { value: "473", label: "Ad-hoc requests resolved in one year" },
-  { value: "4", label: "Countries — global scheduling analytics" },
+  { value: "4", label: "Countries in global scheduling analytics" },
 ];
 
 export default function About() {
@@ -17,21 +17,20 @@ export default function About() {
         <div className="grid md:grid-cols-2 gap-14 items-start">
           <div className="space-y-5">
             <p className="text-slate-600 leading-relaxed">
-              I&apos;m an analytics and insights professional based in Toronto, ON. For the past 6
-              years I&apos;ve been at Skip (SkipTheDishes), Canada&apos;s largest food delivery marketplace,
-              progressing through 4 roles and building the analytics infrastructure behind customer
-              lifecycle, re-engagement, and operational performance.
+              Based in Toronto. I&apos;ve spent 6 years at Skip (SkipTheDishes), Canada&apos;s largest
+              food delivery marketplace, working across 4 roles building the analytics behind how
+              customers are acquired, kept, and won back.
             </p>
             <p className="text-slate-600 leading-relaxed">
-              My work sits at the intersection of SQL, Python, and business strategy. I translate
-              complex data into decisions that marketing, product, and operations teams can act on.
-              I also build AI-powered analytics tools: Toqan, my most recent project, is an AI
-              agent on BigQuery that gives non-technical stakeholders direct self-serve access to
-              customer behavior data.
+              Most of my time is in SQL, Python, and BigQuery, turning messy data into something
+              a marketing lead or product team can act on. My most recent build is Toqan, an AI
+              analytics agent that gave Skip&apos;s re-engagement team direct access to customer
+              behaviour data. Before I built it, they were filing 90+ tickets a year to get basic
+              answers. After, they just asked.
             </p>
             <p className="text-slate-600 leading-relaxed">
-              Core skills: BigQuery, SQL, Python (pandas, NumPy, matplotlib), Tableau, A/B
-              experimentation, cohort analysis, and AI workflow automation via Claude Code and MCP.
+              Strong in BigQuery, SQL, Python, Tableau, A/B testing, cohort analysis, and building
+              AI analytics workflows with Claude Code and MCP.
             </p>
           </div>
 

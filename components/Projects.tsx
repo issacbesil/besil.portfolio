@@ -1,29 +1,29 @@
 const projects = [
   {
-    title: "Toqan — AI Analytics Agent",
+    title: "Toqan: AI Analytics Agent",
     description:
-      "Built an AI-powered self-serve analytics tool on BigQuery for Skip's re-engagement team. Defined adoption KPIs, monitored usage, and embedded query-driven insights into daily workflows. Eliminated 90+ JIRA analyst tickets per year by replacing manual data pulls with a natural-language query interface.",
+      "Skip's re-engagement team was filing 90+ analyst tickets a year just to get basic customer data. I built Toqan, an AI agent on BigQuery, so they could query it themselves. Set up the adoption KPIs, tracked usage, and wired it into their daily workflow. The ticket queue dropped to near zero.",
     tags: ["BigQuery", "AI Agent", "Python", "SQL", "Claude API"],
     highlight: true,
   },
   {
     title: "Reengagement Universe Analysis",
     description:
-      "Segmented Skip's full customer base into 4 behavioral cohorts by churn risk and engagement depth. Built targeted lifecycle re-engagement strategies per cohort, including holdout testing and campaign lift analysis, linking outcomes directly to reactivation metrics.",
+      "Split Skip's full customer base into 4 cohorts by churn risk and engagement depth, then built a targeted re-engagement strategy for each one. Used holdout groups and campaign lift analysis to measure what actually brought customers back.",
     tags: ["Cohort Analysis", "SQL", "Python", "BigQuery", "A/B Testing"],
     highlight: false,
   },
   {
     title: "Global Scheduling & Workforce Analytics",
     description:
-      "Built scheduling performance dashboards and demand forecasting models tracking SLA, courier volumes, and scheduling efficiency across Canada, UK, Australia, and NZ. Supported workforce planning decisions for 4 international markets.",
+      "Built dashboards and demand forecasting models tracking SLA, courier volumes, and scheduling efficiency across Canada, UK, Australia, and NZ. Four countries, one consistent view, cleaner decisions for workforce planning leadership.",
     tags: ["SQL", "Tableau", "Demand Forecasting", "Operations Analytics"],
     highlight: false,
   },
   {
     title: "CRM Lifecycle Measurement Framework",
     description:
-      "Designed holdout testing and campaign lift measurement frameworks for Skip's CRM lifecycle programs. Linked experimental results directly to retention and reactivation KPIs, and delivered monthly performance scorecards to senior leadership with structured recommendations.",
+      "Built a measurement framework for Skip's CRM lifecycle programs using holdout testing and campaign lift analysis. Every experiment result tied back to real retention and reactivation numbers, reported monthly to senior leadership.",
     tags: ["Holdout Testing", "Campaign Lift", "A/B Testing", "Tableau", "BigQuery"],
     highlight: false,
   },

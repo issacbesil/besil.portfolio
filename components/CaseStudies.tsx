@@ -1,21 +1,21 @@
 const studies = [
   {
-    title: "How I built Toqan: an AI analytics agent that eliminated 90 tickets/year",
+    title: "How I built Toqan: an AI agent that killed 90 tickets a year",
     description:
-      "The problem was simple: every data question had to route through an analyst. Here's how I built a self-serve AI agent on BigQuery that changed that.",
+      "Every data question had to route through an analyst. Here's how I built a self-serve AI agent on BigQuery that changed that.",
     tags: ["AI Agent", "BigQuery", "Analytics Engineering"],
   },
   {
-    title: "Segmenting a customer base into 4 behavioral cohorts at scale",
+    title: "Segmenting a customer base into 4 behavioural cohorts",
     description:
-      "How I structured the Reengagement Universe analysis at Skip — the cohort logic, the targeting strategy, and how we measured reactivation lift.",
+      "How I structured the Reengagement Universe at Skip: the cohort logic, the targeting approach, and what actually moved the reactivation numbers.",
     tags: ["Cohort Analysis", "Customer Lifecycle", "Experimentation"],
   },
   {
-    title: "Running A/B tests without a data science team: a field guide",
+    title: "Running A/B tests without a data science team",
     description:
-      "Power analysis, sample size calculation, significance testing, and delivering recommendations that actually get acted on.",
-    tags: ["Experimentation", "Statistics", "Stakeholder Communication"],
+      "Power analysis, sample sizing, significance testing, and getting the result actually acted on.",
+    tags: ["Experimentation", "Statistics", "A/B Testing"],
   },
 ];
 
@@ -28,7 +28,7 @@ export default function CaseStudies() {
           <div className="flex-1 h-px bg-slate-100" />
         </div>
         <p className="text-slate-500 mb-12">
-          Written walkthroughs of projects and analytical methods.
+          Deep dives into how I approached specific problems. More coming as I write them up.
         </p>
         <div className="grid md:grid-cols-3 gap-6">
           {studies.map((s) => (
